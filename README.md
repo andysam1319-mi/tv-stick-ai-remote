@@ -26,6 +26,9 @@ And the part I like most: neither the stick nor the projector is new. Old gear, 
 - I can say **"open YouTube"** or **"play aespa"** to my AI assistant from the couch, and it actually presses the buttons — no remote hunting.
 - My **iPhone screen mirrors** to the projector, with audio routed to a Bluetooth speaker instead of the projector's weak built-in one.
 
+![The projector lighting up my room at night](room.jpg)
+*The finished setup in my room — the projected image on the left, the jellyfish-shaped Bluetooth speaker in the middle, and the projector itself glowing on the right.*
+
 ## Architecture
 
 ```
