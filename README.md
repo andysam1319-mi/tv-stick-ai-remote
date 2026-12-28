@@ -56,7 +56,7 @@ Key idea: the projector runs closed firmware and can't be modified, so the **TV 
 
 ## Safety boundaries (written down on purpose)
 
-- The ADB channel **cannot type into password fields and cannot unlock the screen**. Sign-ins and payments always stay on the physical remote, in my hands.
+- **ADB is powerful: it can type, press buttons, take screenshots and install apps. Only authorize machines you trust.** I always handle logins and payments myself with the remote.
 - Authorization can be revoked at any time; **turn off debugging or Tailscale and the connection dies instantly**. Control never leaves the owner.
 - Tailscale is a private encrypted network with no open ports — nothing is exposed to the public internet.
 - **Only approve authorization prompts from machines you recognize.** If a debugging prompt appears and you didn't just initiate that connection, deny it.
