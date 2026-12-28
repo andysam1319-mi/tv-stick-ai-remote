@@ -56,6 +56,10 @@ Key idea: the projector runs closed firmware and can't be modified, so the **TV 
 - The ADB channel **cannot type into password fields and cannot unlock the screen**. Sign-ins and payments always stay on the physical remote, in my hands.
 - Authorization can be revoked at any time; **turn off debugging or Tailscale and the connection dies instantly**. Control never leaves the owner.
 - Tailscale is a private encrypted network with no open ports — nothing is exposed to the public internet.
+- **Only approve authorization prompts from machines you recognize.** If a debugging prompt appears and you didn't just initiate that connection, deny it.
+- **Protect your Google account** — it is the key to the whole private network. Keep two-step verification on.
+- **Install APKs only from official sources**: get iMirror from its GitHub page, not from random APK download sites.
+- **Factory-reset before the device changes hands.** If you give away or sell the stick, wipe it first so no authorizations survive.
 
 ## Tools (all free)
 
